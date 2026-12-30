@@ -1,0 +1,365 @@
+{
+  "passed": true,
+  "checks": {
+    "join_secrecy": {
+      "ok": true,
+      "can_decrypt": false,
+      "invalid_tags": 1,
+      "rekey_blocks_decrypted": 0
+    },
+    "join": {
+      "block_count": 3,
+      "epoch": 2,
+      "ok": true,
+      "recipients": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rekey": {
+        "MSG_TYPE": "JOIN",
+        "REKEY_NODE_ID": 0,
+        "blocks": [
+          {
+            "ciphertext": "vWEbAdrQIWkKOdgxc8YsARRFfn7ie9YWFW9KkmHxGUtRrpYziDV/mKB54fAfJqXCJx/UnTqRoxbTNcx1/RAXgspwAIhnHgDBkEJmhpiWMNz6wwk2Xx0zxoZSkGXS7Drs+DK5eagHrBzq9o0+tQ9jR3hiPqmIlTpLjvLcF34B8JQXLp26/kvSoX2Ya0R89Qlg4pjbG1ga5t2lw3hTAN1AZCP2AW1u80sl5bXljzs/5dbidmYTZ1+yDLqNeIAo3qWAtRRS2syIpb/LIS7TeH+Sc7oGVkcWTY9oqPiXdy1n6pBhOSnHpabOlxgRI13jgfUyQeGmEyqQcpzAvBcbwxEuxuomj2ZTodHXE6s=",
+            "meta": {
+              "epoch": 2,
+              "purpose": "REKEY",
+              "wrapping_node": 10,
+              "wrapping_version": 1
+            },
+            "nonce": "TiXdHymOZTkAAAAf"
+          },
+          {
+            "ciphertext": "zMvXa82uU1EnGJUWa7AsYNRv/44ZAy7q1ux6PCycfPs3pJId1Ld1UpNr/N680G5HlxxWaRN+CKsRC2qxsgto/6SnfHtV4XlkG426ZNJN7e/z+8td8EP39+5k1t4GwzTNfJBew8g97qXA2Ofx5ipk223Unoh9HDrTwlahPb03eMaGu5HXWJ+GctnQYzuo/WmiOEGI6QsimbO2EEJB8mevbEPPo8sjkvj0FOlywMrpUSKQC1mBY/Ci",
+            "meta": {
+              "epoch": 2,
+              "purpose": "REKEY",
+              "wrapping_node": 3,
+              "wrapping_version": 0
+            },
+            "nonce": "TiXdHymOZTkAAAAg"
+          },
+          {
+            "ciphertext": "xziKZBJ+9lUHa+oQNGH92QviT+C4VqbCMcIP9nvZtB0K+wPpg7nCkzOtccsnv+8+1GmHxbGeCzTdz0OLWBJahgAK1VmUxTvG3Ro5Zbam+YhbRMC8eu0KaB2FlSKgdPpv9tM3qg==",
+            "meta": {
+              "epoch": 2,
+              "purpose": "REKEY",
+              "wrapping_node": 2,
+              "wrapping_version": 0
+            },
+            "nonce": "TiXdHymOZTkAAAAh"
+          }
+        ],
+        "epoch": 2,
+        "type": "REKEY"
+      },
+      "request_id": "802a1d60512946f1ad7f882b9d4c203f",
+      "root": "f0372d264e746ea4a9d356c6112bd4b53cad295df4dd5c081bf2730125c980e3",
+      "type": "RESULT"
+    },
+    "before_delivery": {
+      "dispatched": true,
+      "envelope": {
+        "ciphertext": "f7ES8m3JmXs7ZyBB35BCLO/RHVVHxzjkfDmOsnEwzb0r1DbHbt/l/EsGDQBPYcZXtac=",
+        "meta": {
+          "epoch": 2,
+          "purpose": "MULTICAST",
+          "sequence": 2
+        },
+        "nonce": "TiXdHymOZTkAAAAr"
+      },
+      "ok": true,
+      "policy": {
+        "action": "MULTICAST",
+        "active": true,
+        "allowed": true,
+        "reason": "ALLOW",
+        "role": "Publisher",
+        "subject": 1,
+        "time": "10:00:00",
+        "timezone": "Asia/Saigon",
+        "window": "08:00:00-18:00:00"
+      },
+      "received": {
+        "1": "Xin chào nhóm",
+        "2": "Xin chào nhóm",
+        "3": "Xin chào nhóm",
+        "4": "Xin chào nhóm",
+        "5": "Xin chào nhóm",
+        "6": "Xin chào nhóm",
+        "7": "Xin chào nhóm",
+        "8": "Xin chào nhóm"
+      },
+      "recipients": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "request_id": "f2c69de8e43c434fae88972c323be4e2",
+      "type": "RESULT"
+    },
+    "leave_secrecy": {
+      "ok": true,
+      "can_decrypt": false,
+      "invalid_tags": 1,
+      "rekey_blocks_decrypted": 0
+    },
+    "leave": {
+      "block_count": 6,
+      "epoch": 3,
+      "ok": true,
+      "recipients": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "rekey": {
+        "MSG_TYPE": "LEAVE",
+        "REKEY_NODE_ID": 0,
+        "blocks": [
+          {
+            "ciphertext": "lTYUe/wteNHKp4cYcg7Uag7FAMdlAvFYD5d3r1mNo3ktEp+a3dB11czoJqpMS3ELlUI/b4wyeykxRKLm0Oadv+ENAqEbxU7b79y/j/zykmPQjSXOnl50MX7sLIbqeQbNQFNAU38=",
+            "meta": {
+              "epoch": 3,
+              "purpose": "REKEY",
+              "wrapping_node": 14,
+              "wrapping_version": 0
+            },
+            "nonce": "TiXdHymOZTkAAAA1"
+          },
+          {
+            "ciphertext": "HB/ff8zcvz6cQrJc7bgkydzOr1b9kO/TuzmjT/m3tu0j4/wYlQeq4Z8WAD1wNUCrQQjfIcBZWpL2Mus5k6Bygac+cxr4YHzfjV1kETPzQc1yx09Aq4Wxw4DTIfvzqBs/i9YVvw==",
+            "meta": {
+              "epoch": 3,
+              "purpose": "REKEY",
+              "wrapping_node": 14,
+              "wrapping_version": 3
+            },
+            "nonce": "TiXdHymOZTkAAAA2"
+          },
+          {
+            "ciphertext": "u0qkDH+6wVRm8tfR9hy4L6tOuetnFpepqAjdxlr021SDf2wdiJoTlNtWTEJyJL4eC3yLi/rtdxJbshzzU0HrW1IdmKV4S8cG9gqvlu0EHCfJQdmoplfqi6ar2zaPlp8CQRorHQ==",
+            "meta": {
+              "epoch": 3,
+              "purpose": "REKEY",
+              "wrapping_node": 5,
+              "wrapping_version": 0
+            },
+            "nonce": "TiXdHymOZTkAAAA3"
+          },
+          {
+            "ciphertext": "+k6bey/L8t/tBnmArN3Mk46OH1I2Cx/oOgqyiEQZRbYNMYqTsMJAPoT3XLcGUyGUF7lZY3GqdOrjPvqx3gXSCURmGv/VsKohEFrMu9jqXSYJJESlwT4hjqUxQgtKa1AVjYjGdw==",
+            "meta": {
+              "epoch": 3,
+              "purpose": "REKEY",
+              "wrapping_node": 6,
+              "wrapping_version": 3
+            },
+            "nonce": "TiXdHymOZTkAAAA4"
+          },
+          {
+            "ciphertext": "xWH9vwcijBSVddb8sbIrSf2opHlEApn0TuuXPJLbQomA3Lu5VBiJzdZ253xFYkycVQTLqoiAoUkfFhLxkCPT1OGgUEzFkCJ9w0IQa5V0Sw8Pr8ugss9lfYe4+s2lHes41mwo8g==",
+            "meta": {
+              "epoch": 3,
+              "purpose": "REKEY",
+              "wrapping_node": 1,
+              "wrapping_version": 2
+            },
+            "nonce": "TiXdHymOZTkAAAA5"
+          },
+          {
+            "ciphertext": "clZgf6bXgPbC5nJriCjdmIO7jkkBjk68A7LzaaLaW1eR2Rhz4LiJOyUX5BRYd+03Yz8n29kWjoiwZ4ip70JpKDrItod0zTXpYevtqEs1BGLRAKz/CqWbYFuxzIX19qsJDcNgOw==",
+            "meta": {
+              "epoch": 3,
+              "purpose": "REKEY",
+              "wrapping_node": 2,
+              "wrapping_version": 3
+            },
+            "nonce": "TiXdHymOZTkAAAA6"
+          }
+        ],
+        "epoch": 3,
+        "type": "REKEY"
+      },
+      "request_id": "dc6ce2a3fed84b919c9df460de4dea3b",
+      "root": "03a7be8a1429a3d7ea0fc52c5241aadfcae1f9e3d2b1d6fd4b3ebe1328e8daaa",
+      "type": "RESULT"
+    },
+    "delivery": {
+      "dispatched": true,
+      "envelope": {
+        "ciphertext": "kDVEHV/vRVxWmh2aA89K9nqde+6wpKzspdX/rQif/x1DWsK6gwqxpUDg1VuXJYDYo4AKzQb3Szg=",
+        "meta": {
+          "epoch": 3,
+          "purpose": "MULTICAST",
+          "sequence": 3
+        },
+        "nonce": "TiXdHymOZTkAAABD"
+      },
+      "ok": true,
+      "policy": {
+        "action": "MULTICAST",
+        "active": true,
+        "allowed": true,
+        "reason": "ALLOW",
+        "role": "Publisher",
+        "subject": 1,
+        "time": "10:00:00",
+        "timezone": "Asia/Saigon",
+        "window": "08:00:00-18:00:00"
+      },
+      "received": {
+        "1": "Tin sau khi Client_7 rời",
+        "2": "Tin sau khi Client_7 rời",
+        "3": "Tin sau khi Client_7 rời",
+        "4": "Tin sau khi Client_7 rời",
+        "5": "Tin sau khi Client_7 rời",
+        "6": "Tin sau khi Client_7 rời",
+        "8": "Tin sau khi Client_7 rời"
+      },
+      "recipients": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "request_id": "a7f964941cec44868248d6bf58b8a4af",
+      "type": "RESULT"
+    },
+    "abac_role": {
+      "dispatched": false,
+      "ok": false,
+      "policy": {
+        "action": "MULTICAST",
+        "active": true,
+        "allowed": false,
+        "reason": "ROLE_DENIED",
+        "role": "Subscriber",
+        "subject": 2,
+        "time": "10:00:00",
+        "timezone": "Asia/Saigon",
+        "window": "08:00:00-18:00:00"
+      },
+      "reason": "ROLE_DENIED",
+      "request_id": "f065e0b842a443e5af57fd7bb558529d",
+      "type": "RESULT",
+      "no_delivery_verified": true
+    },
+    "abac_action": {
+      "dispatched": false,
+      "ok": false,
+      "policy": {
+        "action": "WRITE",
+        "active": true,
+        "allowed": false,
+        "reason": "ACTION_DENIED",
+        "role": "Publisher",
+        "subject": 1,
+        "time": "10:00:00",
+        "timezone": "Asia/Saigon",
+        "window": "08:00:00-18:00:00"
+      },
+      "reason": "ACTION_DENIED",
+      "request_id": "59e0b9c2f3494a8dbfaf7055e1d66908",
+      "type": "RESULT",
+      "no_delivery_verified": true
+    },
+    "integrity": {
+      "ok": true,
+      "can_decrypt": false,
+      "invalid_tags": 1,
+      "rekey_blocks_decrypted": 0
+    },
+    "abac_time": {
+      "dispatched": false,
+      "ok": false,
+      "policy": {
+        "action": "MULTICAST",
+        "active": true,
+        "allowed": false,
+        "reason": "TIME_DENIED",
+        "role": "Publisher",
+        "subject": 1,
+        "time": "19:00:00",
+        "timezone": "Asia/Saigon",
+        "window": "08:00:00-18:00:00"
+      },
+      "reason": "TIME_DENIED",
+      "request_id": "51ee468d79564896a2af5b3993c3c136",
+      "type": "RESULT",
+      "no_delivery_verified": true
+    }
+  },
+  "demo_time": "10:00:00 Asia/Saigon",
+  "controller_pid": 16224,
+  "pids": {
+    "KEY_SERVER": 37048,
+    "CLIENT_1": 20860,
+    "CLIENT_2": 35932,
+    "CLIENT_3": 25560,
+    "CLIENT_4": 18124,
+    "CLIENT_5": 35236,
+    "CLIENT_6": 6616,
+    "CLIENT_7": 39908,
+    "CLIENT_8": 39712
+  },
+  "cleanup": {
+    "ok": true,
+    "stopped": {
+      "CLIENT_1": true,
+      "CLIENT_2": true,
+      "CLIENT_3": true,
+      "CLIENT_4": true,
+      "CLIENT_5": true,
+      "CLIENT_6": true,
+      "CLIENT_7": true,
+      "CLIENT_8": true,
+      "KEY_SERVER": true
+    },
+    "forced": [],
+    "port_closed": true,
+    "exitcodes": {
+      "KEY_SERVER": 0,
+      "CLIENT_1": 0,
+      "CLIENT_2": 0,
+      "CLIENT_3": 0,
+      "CLIENT_4": 0,
+      "CLIENT_5": 0,
+      "CLIENT_6": 0,
+      "CLIENT_7": 0,
+      "CLIENT_8": 0
+    }
+  },
+  "outside_cleanup": {
+    "ok": true,
+    "stopped": {
+      "CLIENT_1": true,
+      "CLIENT_2": true,
+      "KEY_SERVER": true
+    },
+    "forced": [],
+    "port_closed": true,
+    "exitcodes": {
+      "KEY_SERVER": 0,
+      "CLIENT_1": 0,
+      "CLIENT_2": 0
+    }
+  }
+}
